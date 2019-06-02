@@ -41,3 +41,4 @@ After ViewModel retrieves info from UseCase threw observer, then it updates scre
 3. Posts validation, by example email.
 4. More UI tests
 5. Application could store data in offline mode and show to the user info that he is currently offline in the case, if there is something stored in data repository. (by example Room from Android Components library).
+6. Code cleaning, image shrinking, proguard or r8 obfuscation
