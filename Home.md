@@ -6,6 +6,7 @@ Android Components:
 * Androidx
 * Motion Layout
 * ConstraintLayout
+* LiveData
 
 Used libraries:
 * Lottie
@@ -32,6 +33,7 @@ Threw presentation layer viewModel asks threw independent useCases for things, w
 useCases stored in domain layer retrieve models from repositories, which are stored in data layer.
 
 After ViewModel retrieves info from UseCase threw observer, then it updates screen state. Thanks to that screen knows what has to be done (by example adapter will update items, network error will be shown and so on).
+[MVI Android Article](https://www.raywenderlich.com/817602-mvi-architecture-for-android-tutorial-getting-started)
 
 # What to improve?
 1. UI experience - card items can be done better, post detail could be improved
