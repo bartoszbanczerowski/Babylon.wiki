@@ -44,6 +44,8 @@ After ViewModel retrieves info from UseCase threw observer, then it updates scre
 6. Code cleaning, image shrinking, proguard or r8 obfuscation
 
 # Testing
-jUnitTests and UI tests can be started threw Terminal by writing:
-
+jUnitTests can be started threw Terminal by writing:
 ` ./gradlew test`
+
+UI can be started threw Terminal by writing:
+` ./gradlew connectedAndroidTest
