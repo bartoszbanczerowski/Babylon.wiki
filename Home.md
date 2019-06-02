@@ -48,4 +48,4 @@ jUnit tests can be started threw Terminal by writing:
 ` ./gradlew test`
 
 UI tests can be started threw Terminal by writing:
-` ./gradlew connectedAndroidTest
+` ./gradlew connectedAndroidTest`
