@@ -23,6 +23,11 @@ Tests:
 System Crash Report:
 * Crashlytics
 
+
+# Project
+Used Github's project's panel to create tasks for each part of the project. Each task has his own feature branch.
+For each feature branch pull request was made, reviewed (by myself :D ) and merge into main branch.
+
 # Background
 Simple posts reader application, where user can read people posts and look into post detail.
 App is done in Clean Architecure principles: 
